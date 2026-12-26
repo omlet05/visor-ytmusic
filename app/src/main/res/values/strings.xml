@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Visor YT Music</string>
+    <string name="app_subtitle">Meta smart glasses companion</string>
+
+    <!-- Notification channels & notifications -->
+    <string name="channel_bridge_name">Visor Bridge Service</string>
+    <string name="channel_bridge_desc">Keeps YouTube Music tools and voice commands connected to Visor.</string>
+    <string name="channel_playback_name">Music Playback</string>
+    <string name="channel_playback_desc">Tap to launch playback when triggered while the phone is locked.</string>
+    <string name="notif_bridge_title">Visor YT Music active</string>
+    <string name="notif_bridge_connected">Connected to Visor (%1$d/%2$d scopes active)</string>
+    <string name="notif_bridge_connecting">Connecting to Visor…</string>
+    <string name="notif_bridge_waiting">Waiting for Visor…</string>
+    <string name="notif_bridge_missing">Visor app is not installed</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="notif_playback_title">Play on %1$s</string>
+    <string name="notif_playback_text">Tap to play: %1$s</string>
+
+    <!-- Section headings -->
+    <string name="section_status">Visor Connection</string>
+    <string name="section_account">Account &amp; Credentials</string>
+    <string name="section_library">Library &amp; Quick Tests</string>
+    <string name="section_log">Activity Log</string>
+
+    <!-- Status section -->
+    <string name="status_visor_connected">Connected to Visor %1$s</string>
+    <string name="status_visor_connecting">Connecting to Visor…</string>
+    <string name="status_visor_disconnected">Bridge stopped</string>
+    <string name="status_visor_missing">Visor is not installed on this phone</string>
+    <string name="status_visor_error">Connection error: %1$s</string>
+    <string name="status_glasses_connected">%1$s · Connected</string>
+    <string name="status_glasses_connecting">%1$s · Connecting</string>
+    <string name="status_glasses_disconnected">Glasses disconnected</string>
+    <string name="status_battery_format">%1$d%%</string>
+    <string name="status_battery_charging">%1$d%% · Charging</string>
+    <string name="bridge_toggle_label">Background Bridge</string>
+    <string name="bridge_toggle_desc">Runs a persistent service so assistant tools and voice commands stay available.</string>
+    <string name="scopes_label">Visor Scopes</string>
+    <string name="scope_assistant">Assistant</string>
+    <string name="scope_voice">Voice</string>
+    <string name="scope_state">State</string>
+    <string name="scope_granted_cd">%1$s scope granted</string>
+    <string name="scope_missing_cd">%1$s scope not granted</string>
+    <string name="btn_request_scopes">Grant Visor Scopes (%1$d missing)</string>
+    <string name="btn_all_scopes_granted">All required scopes granted</string>
+    <string name="btn_refresh_scopes_cd">Refresh Visor scopes</string>
+    <string name="notif_permission_banner">Allow notifications so the bridge can run reliably and offer lockscreen playback taps.</string>
+    <string name="btn_allow_notifications">Allow Notifications</string>
+
+    <!-- Account & OAuth section -->
+    <string name="auth_status_signed_in">Signed in via Google OAuth</string>
+    <string name="auth_status_signed_in_as">Signed in as %1$s</string>
+    <string name="auth_status_in_progress">Waiting for Google sign-in via browser…</string>
+    <string name="auth_status_api_key_only">Public API Key mode (no personal library)</string>
+    <string name="auth_status_not_configured">Not signed in</string>
+    <string name="oauth_mode_label">OAuth Redirect Mode</string>
+    <string name="oauth_mode_loopback">Desktop Loopback (Recommended)</string>
+    <string name="oauth_mode_custom_uri">Android Custom URI</string>
+    <string name="oauth_client_id_label">Google OAuth Client ID</string>
+    <string name="oauth_client_id_placeholder">1234567890-xxxx.apps.googleusercontent.com</string>
+    <string name="oauth_client_secret_label">Client Secret (Desktop clients only)</string>
+    <string name="oauth_client_secret_hint">Required for Desktop OAuth clients; leave empty for Android OAuth clients.</string>
+    <string name="btn_sign_in_google">Sign in with Google</string>
+    <string name="btn_cancel_sign_in">Cancel Sign-in</string>
+    <string name="btn_sign_out">Sign out &amp; Revoke</string>
+    <string name="oauth_guide_toggle">Google Cloud OAuth Setup Guide</string>
+    <string name="oauth_guide_body">1. Open Google Cloud Console → APIs &amp; Services → Library and enable "YouTube Data API v3".\n2. Go to OAuth consent screen (External), add yourself as a Test User, and add scope youtube.readonly.\n3. Go to Credentials → Create Credentials → OAuth client ID.\n4. Choose "Desktop app" (easiest — zero SHA-1 fingerprint needed, loopback http://127.0.0.1 is allowed automatically), then paste the Client ID and Client Secret above.\n5. Or choose "Android" with package com.visorapps.ytmusic and custom URI scheme com.visorapps.ytmusic:/oauth2redirect.</string>
+    <string name="api_key_label">Optional YouTube Data API v3 Key (Fallback)</string>
+    <string name="api_key_hint">Used for public track and playlist search when not signed in with Google.</string>
+    <string name="api_key_saved_badge">Key saved (encrypted)</string>
+    <string name="btn_save_api_key">Save Key</string>
+    <string name="btn_clear_api_key">Clear Key</string>
+    <string name="cd_toggle_secret_visibility">Toggle secret visibility</string>
+    <string name="player_label">Preferred Music Player</string>
+    <string name="player_youtube_music">YouTube Music</string>
+    <string name="player_metrolist">Metrolist</string>
+    <string name="player_installed_suffix">Installed</string>
+    <string name="player_missing_suffix">Not installed</string>
+
+    <!-- Library & Quick Tests section -->
+    <string name="btn_refresh_playlists">Refresh Playlists</string>
+    <string name="btn_test_liked">Play Liked Music</string>
+    <string name="btn_test_liked_shuffle">Shuffle Liked</string>
+    <string name="quick_search_label">Quick Track Search &amp; Play</string>
+    <string name="quick_search_placeholder">e.g. Daft Punk Get Lucky</string>
+    <string name="btn_play_search">Play</string>
+    <string name="playlists_empty_signed_out">Sign in with Google OAuth to browse and voice-play your personal playlists and Liked Music.</string>
+    <string name="playlists_empty_none">No personal playlists loaded yet. Tap Refresh Playlists.</string>
+    <string name="playlist_track_count">%1$d tracks</string>
+    <string name="cd_play_playlist">Play playlist %1$s</string>
+    <string name="cd_refresh_playlists">Refresh personal playlists</string>
+
+    <!-- Activity Log section -->
+    <string name="log_empty">No events yet. Connect Visor or test playback above.</string>
+    <string name="cd_clear_log">Clear activity log</string>
+    <string name="btn_clear_log">Clear</string>
+
+    <!-- Voice Launch Activity -->
+    <string name="voice_launch_title">Visor Voice Command</string>
+    <string name="voice_launch_processing">Working on your request…</string>
+    <string name="voice_launch_waiting">Waiting for a Visor voice request…</string>
+    <string name="btn_open_companion">Open Visor YT Music</string>
+    <string name="btn_close">Close</string>
+
+    <!-- Assistant / Voice / API messages -->
+    <string name="err_not_configured">YouTube Music is not configured yet. Open Visor YT Music to sign in with Google or add an API key.</string>
+    <string name="err_oauth_required">This requires signing in with your Google account in Visor YT Music.</string>
+    <string name="err_missing_client_id">Enter your Google OAuth Client ID first.</string>
+    <string name="err_oauth_cancelled">Google sign-in was cancelled.</string>
+    <string name="err_oauth_state_mismatch">Security check failed during Google sign-in. Please try again.</string>
+    <string name="err_oauth_timeout">Google sign-in timed out. Please try again.</string>
+    <string name="err_oauth_failed">Google sign-in failed: %1$s</string>
+    <string name="err_no_tracks_found">No tracks found on YouTube Music for "%1$s".</string>
+    <string name="err_no_playlist_found">Could not find a playlist named "%1$s".</string>
+    <string name="err_no_playlists_in_account">Your YouTube Music account has no playlists yet.</string>
+    <string name="err_launch_failed">Could not open YouTube Music on the phone.</string>
+    <string name="msg_playing_track">Playing %1$s by %2$s on %3$s.</string>
+    <string name="msg_playing_track_notif">Ready to play %1$s by %2$s. Tap the notification on your phone if the screen is locked.</string>
+    <string name="msg_playing_playlist">Playing playlist %1$s on %2$s.</string>
+    <string name="msg_playing_playlist_track">Playing playlist %1$s starting with %2$s on %3$s.</string>
+    <string name="msg_playing_playlist_notif">Playlist %1$s is ready. Tap the notification on your phone if the screen is locked.</string>
+    <string name="msg_playing_liked">Playing your Liked Music on %1$s.</string>
+    <string name="msg_playing_liked_track">Playing your Liked Music starting with %1$s on %2$s.</string>
+    <string name="msg_playing_liked_notif">Your Liked Music is ready. Tap the notification on your phone if the screen is locked.</string>
+    <string name="msg_playlists_summary">You have %1$d playlists: %2$s.</string>
+    <string name="msg_voice_help">Ask me to play a song, play a playlist, list your playlists, or play your Liked Music.</string>
+
+    <!-- Loopback browser response -->
+    <string name="oauth_html_title">Visor YT Music — Signed in</string>
+    <string name="oauth_html_success">Sign-in complete! Returning to Visor YT Music…</string>
+    <string name="oauth_html_error">Sign-in could not be completed. You can close this tab and return to Visor YT Music.</string>
+    <string name="oauth_html_return_btn">Return to Visor YT Music</string>
+</resources>

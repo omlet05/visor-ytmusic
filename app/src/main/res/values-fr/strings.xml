@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Visor YT Music</string>
+    <string name="app_subtitle">Compagnon lunettes connectées Meta</string>
+
+    <!-- Notification channels & notifications -->
+    <string name="channel_bridge_name">Service Pont Visor</string>
+    <string name="channel_bridge_desc">Maintient la connexion des outils et commandes vocales YouTube Music avec Visor.</string>
+    <string name="channel_playback_name">Lecture musicale</string>
+    <string name="channel_playback_desc">Appuyez pour lancer la lecture lorsqu’elle est déclenchée téléphone verrouillé.</string>
+    <string name="notif_bridge_title">Visor YT Music actif</string>
+    <string name="notif_bridge_connected">Connecté à Visor (%1$d/%2$d autorisations actives)</string>
+    <string name="notif_bridge_connecting">Connexion à Visor…</string>
+    <string name="notif_bridge_waiting">En attente de Visor…</string>
+    <string name="notif_bridge_missing">L’application Visor n’est pas installée</string>
+    <string name="notif_action_stop">Arrêter</string>
+    <string name="notif_playback_title">Lire sur %1$s</string>
+    <string name="notif_playback_text">Appuyez pour lire : %1$s</string>
+
+    <!-- Section headings -->
+    <string name="section_status">Connexion Visor</string>
+    <string name="section_account">Compte et identifiants</string>
+    <string name="section_library">Bibliothèque et tests rapides</string>
+    <string name="section_log">Journal d’activité</string>
+
+    <!-- Status section -->
+    <string name="status_visor_connected">Connecté à Visor %1$s</string>
+    <string name="status_visor_connecting">Connexion à Visor…</string>
+    <string name="status_visor_disconnected">Pont arrêté</string>
+    <string name="status_visor_missing">Visor n’est pas installé sur ce téléphone</string>
+    <string name="status_visor_error">Erreur de connexion : %1$s</string>
+    <string name="status_glasses_connected">%1$s · Connectées</string>
+    <string name="status_glasses_connecting">%1$s · Connexion</string>
+    <string name="status_glasses_disconnected">Lunettes déconnectées</string>
+    <string name="status_battery_format">%1$d%%</string>
+    <string name="status_battery_charging">%1$d%% · En charge</string>
+    <string name="bridge_toggle_label">Pont en arrière-plan</string>
+    <string name="bridge_toggle_desc">Maintient un service actif pour que les outils de l’assistant et la voix restent disponibles.</string>
+    <string name="scopes_label">Autorisations Visor</string>
+    <string name="scope_assistant">Assistant</string>
+    <string name="scope_voice">Voix</string>
+    <string name="scope_state">État</string>
+    <string name="scope_granted_cd">Autorisation %1$s accordée</string>
+    <string name="scope_missing_cd">Autorisation %1$s manquante</string>
+    <string name="btn_request_scopes">Accorder les autorisations Visor (%1$d manquantes)</string>
+    <string name="btn_all_scopes_granted">Toutes les autorisations requises sont accordées</string>
+    <string name="btn_refresh_scopes_cd">Actualiser les autorisations Visor</string>
+    <string name="notif_permission_banner">Autorisez les notifications pour maintenir le pont actif et proposer la lecture sur écran verrouillé.</string>
+    <string name="btn_allow_notifications">Autoriser les notifications</string>
+
+    <!-- Account & OAuth section -->
+    <string name="auth_status_signed_in">Connecté via Google OAuth</string>
+    <string name="auth_status_signed_in_as">Connecté en tant que %1$s</string>
+    <string name="auth_status_in_progress">En attente de la connexion Google dans le navigateur…</string>
+    <string name="auth_status_api_key_only">Mode clé API publique (sans bibliothèque personnelle)</string>
+    <string name="auth_status_not_configured">Non connecté</string>
+    <string name="oauth_mode_label">Mode de redirection OAuth</string>
+    <string name="oauth_mode_loopback">Boucle locale Desktop (Recommandé)</string>
+    <string name="oauth_mode_custom_uri">URI personnalisé Android</string>
+    <string name="oauth_client_id_label">ID client Google OAuth</string>
+    <string name="oauth_client_id_placeholder">1234567890-xxxx.apps.googleusercontent.com</string>
+    <string name="oauth_client_secret_label">Secret client (clients Desktop uniquement)</string>
+    <string name="oauth_client_secret_hint">Requis pour les clients OAuth Desktop ; laissez vide pour un client OAuth Android.</string>
+    <string name="btn_sign_in_google">Se connecter avec Google</string>
+    <string name="btn_cancel_sign_in">Annuler la connexion</string>
+    <string name="btn_sign_out">Se déconnecter et révoquer</string>
+    <string name="oauth_guide_toggle">Guide de configuration Google Cloud OAuth</string>
+    <string name="oauth_guide_body">1. Ouvrez Google Cloud Console → API et services → Bibliothèque et activez « YouTube Data API v3 ».\n2. Dans l’écran de consentement OAuth (Externe), ajoutez-vous comme utilisateur test et ajoutez le champ youtube.readonly.\n3. Dans Identifiants → Créer des identifiants → ID client OAuth.\n4. Choisissez « Application de bureau » (le plus simple : aucune empreinte SHA-1 requise, http://127.0.0.1 est autorisé automatiquement), puis collez l’ID client et le secret ci-dessus.\n5. Ou choisissez « Android » avec le package com.visorapps.ytmusic et le schéma URI com.visorapps.ytmusic:/oauth2redirect.</string>
+    <string name="api_key_label">Clé YouTube Data API v3 optionnelle (secours)</string>
+    <string name="api_key_hint">Utilisée pour la recherche publique de titres et playlists lorsque vous n’êtes pas connecté à Google.</string>
+    <string name="api_key_saved_badge">Clé enregistrée (chiffrée)</string>
+    <string name="btn_save_api_key">Enregistrer</string>
+    <string name="btn_clear_api_key">Effacer</string>
+    <string name="cd_toggle_secret_visibility">Afficher ou masquer le secret</string>
+    <string name="player_label">Lecteur musical préféré</string>
+    <string name="player_youtube_music">YouTube Music</string>
+    <string name="player_metrolist">Metrolist</string>
+    <string name="player_installed_suffix">Installé</string>
+    <string name="player_missing_suffix">Non installé</string>
+
+    <!-- Library & Quick Tests section -->
+    <string name="btn_refresh_playlists">Actualiser les playlists</string>
+    <string name="btn_test_liked">Lire Titres likés</string>
+    <string name="btn_test_liked_shuffle">Aléatoire Likés</string>
+    <string name="quick_search_label">Recherche et lecture rapides</string>
+    <string name="quick_search_placeholder">ex. Daft Punk Get Lucky</string>
+    <string name="btn_play_search">Lire</string>
+    <string name="playlists_empty_signed_out">Connectez-vous avec Google OAuth pour parcourir et lancer à la voix vos playlists personnelles et vos Titres likés.</string>
+    <string name="playlists_empty_none">Aucune playlist personnelle chargée. Appuyez sur Actualiser les playlists.</string>
+    <string name="playlist_track_count">%1$d titres</string>
+    <string name="cd_play_playlist">Lire la playlist %1$s</string>
+    <string name="cd_refresh_playlists">Actualiser les playlists personnelles</string>
+
+    <!-- Activity Log section -->
+    <string name="log_empty">Aucun événement pour le moment. Connectez Visor ou testez la lecture ci-dessus.</string>
+    <string name="cd_clear_log">Effacer le journal d’activité</string>
+    <string name="btn_clear_log">Effacer</string>
+
+    <!-- Voice Launch Activity -->
+    <string name="voice_launch_title">Commande vocale Visor</string>
+    <string name="voice_launch_processing">Traitement de votre demande…</string>
+    <string name="voice_launch_waiting">En attente d’une commande vocale Visor…</string>
+    <string name="btn_open_companion">Ouvrir Visor YT Music</string>
+    <string name="btn_close">Fermer</string>
+
+    <!-- Assistant / Voice / API messages -->
+    <string name="err_not_configured">YouTube Music n’est pas encore configuré. Ouvrez Visor YT Music pour vous connecter avec Google ou ajouter une clé API.</string>
+    <string name="err_oauth_required">Cette action nécessite de vous connecter avec votre compte Google dans Visor YT Music.</string>
+    <string name="err_missing_client_id">Saisissez d’abord votre ID client Google OAuth.</string>
+    <string name="err_oauth_cancelled">La connexion Google a été annulée.</string>
+    <string name="err_oauth_state_mismatch">Échec de la vérification de sécurité lors de la connexion Google. Veuillez réessayer.</string>
+    <string name="err_oauth_timeout">Délai dépassé pour la connexion Google. Veuillez réessayer.</string>
+    <string name="err_oauth_failed">Échec de la connexion Google : %1$s</string>
+    <string name="err_no_tracks_found">Aucun titre trouvé sur YouTube Music pour « %1$s ».</string>
+    <string name="err_no_playlist_found">Impossible de trouver une playlist nommée « %1$s ».</string>
+    <string name="err_no_playlists_in_account">Votre compte YouTube Music ne contient aucune playlist pour le moment.</string>
+    <string name="err_launch_failed">Impossible d’ouvrir YouTube Music sur le téléphone.</string>
+    <string name="msg_playing_track">Lecture de %1$s par %2$s sur %3$s.</string>
+    <string name="msg_playing_track_notif">%1$s par %2$s prêt à être lu. Appuyez sur la notification sur votre téléphone si l’écran est verrouillé.</string>
+    <string name="msg_playing_playlist">Lecture de la playlist %1$s sur %2$s.</string>
+    <string name="msg_playing_playlist_track">Lecture de la playlist %1$s en commençant par %2$s sur %3$s.</string>
+    <string name="msg_playing_playlist_notif">La playlist %1$s est prête. Appuyez sur la notification sur votre téléphone si l’écran est verrouillé.</string>
+    <string name="msg_playing_liked">Lecture de vos Titres likés sur %1$s.</string>
+    <string name="msg_playing_liked_track">Lecture de vos Titres likés en commençant par %1$s sur %2$s.</string>
+    <string name="msg_playing_liked_notif">Vos Titres likés sont prêts. Appuyez sur la notification sur votre téléphone si l’écran est verrouillé.</string>
+    <string name="msg_playlists_summary">Vous avez %1$d playlists : %2$s.</string>
+    <string name="msg_voice_help">Demandez-moi de lancer un titre, une playlist, de lister vos playlists ou de lire vos Titres likés.</string>
+
+    <!-- Loopback browser response -->
+    <string name="oauth_html_title">Visor YT Music — Connecté</string>
+    <string name="oauth_html_success">Connexion réussie ! Retour vers Visor YT Music…</string>
+    <string name="oauth_html_error">La connexion n’a pas pu aboutir. Vous pouvez fermer cet onglet et revenir à Visor YT Music.</string>
+    <string name="oauth_html_return_btn">Revenir à Visor YT Music</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="voice_phrases">
+        <item>youtube music</item>
+        <item>yt music</item>
+        <item>mes playlists</item>
+        <item>titres likés</item>
+        <item>liked music</item>
+        <item>my playlists</item>
+    </string-array>
+</resources>
